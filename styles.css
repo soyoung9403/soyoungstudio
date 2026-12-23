@@ -230,3 +230,8 @@ h1, h2, h3, .display { font-family: "Inter", sans-serif; font-variation-settings
   .health-cards { grid-template-columns: 1fr; gap: 16px; margin-top: 0; max-width: 360px; }
   .health-phone { justify-self: center; width: calc((100% - 24px) / 3); }
 }
+
+/* Coming soon card (not clickable) */
+.card.soon { cursor: default; }
+.card.soon:hover .thumb { opacity: 1; }
+.soon-label { margin-left: 10px; font-size: 15px; letter-spacing: 0; color: var(--gray2); white-space: nowrap; }
